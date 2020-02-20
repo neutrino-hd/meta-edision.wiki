@@ -15,7 +15,7 @@ This shows how to setup the buildsystem for the "Edision OSmio+ 4K" Settop Box
 
 `git clone -b zeus git://git.yoctoproject.org/poky`
 
-* Clone meta layers for neutrino and hd51 into the poky folder
+* Clone meta layers for neutrino and osmio+4k into the poky folder
 
 `cd poky`
 
