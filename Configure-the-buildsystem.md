@@ -13,17 +13,17 @@ This shows how to setup the buildsystem for the "Edision OSmio+ 4K" Settop Box
 
 `cd ~/yocto`
 
-`git clone -b dunfell git://git.yoctoproject.org/poky`
+`git clone -b gatesgarth git://git.yoctoproject.org/poky`
 
 * Clone meta layers for neutrino and osmio+4k into the poky folder
 
 `cd poky`
 
-`git clone -b dunfell https://github.com/neutrino-hd/meta-edision.git`
+`git clone -b gatesgarth https://github.com/neutrino-hd/meta-edision.git`
 
-`git clone -b dunfell https://github.com/neutrino-hd/meta-neutrino.git`
+`git clone -b gatesgarth https://github.com/neutrino-hd/meta-neutrino.git`
 
-`git clone -b dunfell https://github.com/meta-qt5/meta-qt5.git`
+`git clone -b gatesgarth https://github.com/meta-qt5/meta-qt5.git`
 
 * Set the config example to an export variable
 
